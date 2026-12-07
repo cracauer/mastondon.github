@@ -138,7 +138,7 @@ wanted by the project before submitting a PR.
 
 ## 4. Copyright & Legal
 
-By submitting a contribution to Mastodon, you represent and warrant that:
+By submitting a contribution to FreeBSD, you represent and warrant that:
 
 1. You have the legal right to submit the contribution under the
 project's (or specific repository) licence. 
